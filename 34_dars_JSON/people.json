@@ -1,0 +1,7 @@
+{
+  "people": [
+    {"name": "Ali", "age": 25},
+    {"name": "Laylo", "age": 30},
+    {"name": "Anvar", "age": 22}
+  ]
+}

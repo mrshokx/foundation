@@ -1,0 +1,6 @@
+{
+  "products": [
+    {"name": "Olma", "price": 5000},
+    {"name": "Shaftoli", "price": 7000}
+  ]
+}
